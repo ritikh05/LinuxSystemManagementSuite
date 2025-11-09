@@ -1,0 +1,10 @@
+# Ignore build artifacts
+/build/
+*.o
+*.out
+*.exe
+*.log
+*.cache
+*.cmake
+Makefile
+lsms
